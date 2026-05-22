@@ -179,6 +179,7 @@ footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-
     <ol>
       <li><a href="#tldr">Resumen ejecutivo</a></li>
       <li><a href="#hoy">Estado actual</a></li>
+      <li><a href="#fillrate">Fill rate Custom Fields</a></li>
       <li><a href="#analisis">Análisis</a></li>
       <li><a href="#viabilidad">Viabilidad consolidación</a></li>
       <li><a href="#plan">Plan de migración</a></li>
@@ -319,8 +320,105 @@ footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-
 
 <hr class="hr">
 
+<section id="fillrate">
+  <h2 data-num="02">Fill rate de Custom Fields</h2>
+  <p class="section-sub">/ datos reales: ¿qué % de conversaciones efectivamente llena cada campo?</p>
+
+  <p>Se sampleó la base de contactos reales por canal y se midió, para cada Custom Field que debería llenar el bot, en qué proporción quedó realmente con un valor guardado. Resultado: <strong>la extracción de datos está gravemente subutilizada</strong>.</p>
+
+  <h3>📱 WhatsApp — Carla SL + Empresas <span style="color:var(--text-3); font-weight:400; font-size:14px; font-family: 'JetBrains Mono', monospace;">(n=44 contactos)</span></h3>
+  <table>
+    <thead><tr><th>Custom Field</th><th style="text-align:right">Llenados</th><th style="text-align:right">%</th><th>Distribución</th></tr></thead>
+    <tbody>
+      <tr><td>¿Qué servicio necesitas?</td><td class="num">38/44</td><td class="num"><strong style="color:var(--green)">86.4%</strong></td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--green)">████████████████████</span></td></tr>
+      <tr><td>Presupuesto</td><td class="num">10/44</td><td class="num">22.7%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">█████</span></td></tr>
+      <tr><td>Marca y Modelo</td><td class="num">5/44</td><td class="num">11.4%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">██</span></td></tr>
+      <tr><td>Servicio</td><td class="num">3/44</td><td class="num">6.8%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">█</span></td></tr>
+      <tr><td>Equipo de la promoción</td><td class="num">3/44</td><td class="num">6.8%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">█</span></td></tr>
+      <tr><td>Equipo a reparar</td><td class="num">1/44</td><td class="num">2.3%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">·</span></td></tr>
+      <tr><td>Falla</td><td class="num">0/44</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+      <tr><td>Garantía</td><td class="num">0/44</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+      <tr><td>Enciende</td><td class="num">0/44</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+      <tr><td>Modelo</td><td class="num">0/44</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+      <tr><td>Requiere factura</td><td class="num">0/44</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <h3>📷 Instagram — Carla Redes <span style="color:var(--text-3); font-weight:400; font-size:14px; font-family: 'JetBrains Mono', monospace;">(n=31 contactos)</span></h3>
+  <table>
+    <thead><tr><th>Custom Field</th><th style="text-align:right">Llenados</th><th style="text-align:right">%</th><th>Distribución</th></tr></thead>
+    <tbody>
+      <tr><td>¿Qué servicio necesitas?</td><td class="num">13/31</td><td class="num">41.9%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">██████████</span></td></tr>
+      <tr><td>Presupuesto</td><td class="num">4/31</td><td class="num">12.9%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">███</span></td></tr>
+      <tr><td>Marca y Modelo</td><td class="num">4/31</td><td class="num">12.9%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">███</span></td></tr>
+      <tr><td>Equipo de la promoción</td><td class="num">2/31</td><td class="num">6.5%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">█</span></td></tr>
+      <tr><td>Falla</td><td class="num">1/31</td><td class="num">3.2%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">·</span></td></tr>
+      <tr><td>Garantía</td><td class="num">1/31</td><td class="num">3.2%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">·</span></td></tr>
+      <tr><td>Enciende</td><td class="num">1/31</td><td class="num">3.2%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">·</span></td></tr>
+      <tr><td>Equipo a reparar</td><td class="num">1/31</td><td class="num">3.2%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">·</span></td></tr>
+      <tr><td>Servicio</td><td class="num">1/31</td><td class="num">3.2%</td><td><span style="font-family:'JetBrains Mono',monospace;color:var(--red)">·</span></td></tr>
+      <tr><td>Modelo</td><td class="num">0/31</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+      <tr><td>Requiere factura</td><td class="num">0/31</td><td class="num"><span class="tag red">0%</span></td><td></td></tr>
+    </tbody>
+  </table>
+
+  <h3>Lectura crítica</h3>
+
+  <div class="callout danger">
+    <span class="callout-icon">●</span>
+    <div class="callout-body">
+      <p><strong>El campo "¿Qué servicio necesitas?" (86% en WhatsApp) NO lo llena el bot</strong> — viene de un Workflow o Form previo. Si lo descontamos, el bot real extrae datos efectivamente en <strong>menos del 25% de las conversaciones</strong>.</p>
+    </div>
+  </div>
+
+  <div class="callout danger">
+    <span class="callout-icon">●</span>
+    <div class="callout-body">
+      <p><strong>Flujo de Reparación está roto en la extracción:</strong> 5 campos críticos (Falla, Enciende, Garantía, Modelo, Equipo a reparar) están en <strong>0% en WhatsApp</strong>. El prompt define un escenario claro de reparación con 5 preguntas, pero ningún dato queda guardado en el CRM.</p>
+    </div>
+  </div>
+
+  <div class="callout warn">
+    <span class="callout-icon">▲</span>
+    <div class="callout-body">
+      <p><strong>"Requiere factura" en 0% absoluto</strong> — el bot Empresas debería preguntarlo (es la diferenciación natural B2B) pero nunca lo hace. Refuerza que Empresas no está actuando distinto a SL pese a tener prompt distinto en nombre.</p>
+    </div>
+  </div>
+
+  <div class="callout warn">
+    <span class="callout-icon">▲</span>
+    <div class="callout-body">
+      <p><strong>Presupuesto solo en 22% (WA) y 13% (IG)</strong> — uno de los datos más importantes para calificación de lead, y se extrae solo 1 de cada 5 veces en el mejor caso. Sin presupuesto guardado, el equipo de ventas no puede priorizar.</p>
+    </div>
+  </div>
+
+  <div class="callout warn">
+    <span class="callout-icon">▲</span>
+    <div class="callout-body">
+      <p><strong>Instagram extrae aún menos que WhatsApp</strong> — Carla Redes tiene 12 actions configuradas y solo 2-3 se activan con frecuencia. La complejidad extra (12 vs 9 campos) no se traduce en mayor recolección.</p>
+    </div>
+  </div>
+
+  <h3>Causas probables</h3>
+  <ul>
+    <li><strong>"Output Example" mal configurado</strong> en cada Add Contact Info — el bot no sabe en qué formato extraer el dato</li>
+    <li><strong>Conversaciones cortas</strong> — leads abandonan antes de que el bot llegue a preguntar todos los datos</li>
+    <li><strong>El prompt no fuerza el orden de preguntas</strong> — el bot improvisa y se salta campos</li>
+    <li><strong>Add Contact Info solo llena vacíos</strong> — pero como casi todo está vacío, esta no es la causa principal</li>
+  </ul>
+
+  <div class="callout info">
+    <span class="callout-icon">i</span>
+    <div class="callout-body">
+      <p><strong>Implicancia para la consolidación:</strong> esto <strong>refuerza</strong> la decisión de pasar a 1 solo bot. Hoy hay <strong>30+ Add Contact Info actions repartidos entre 3 bots</strong> y casi ninguno funciona. Consolidar permite tener UNA lista de 8-10 actions bien diseñadas, cada una con su Output Example revisado, y métricas centralizadas en un solo bot para poder medir y mejorar.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="hr">
+
 <section id="analisis">
-  <h2 data-num="02">Análisis: ¿cuál es el problema?</h2>
+  <h2 data-num="03">Análisis: ¿cuál es el problema?</h2>
   <p class="section-sub">/ qué diferencia realmente los 3 bots y qué cuesta mantenerlos</p>
 
   <h3>Comparación dimensión por dimensión</h3>
@@ -356,7 +454,7 @@ footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-
 <hr class="hr">
 
 <section id="viabilidad">
-  <h2 data-num="03">Viabilidad de consolidación: 3 → 1</h2>
+  <h2 data-num="04">Viabilidad de consolidación: 3 → 1</h2>
   <p class="section-sub">/ qué permite GHL y cómo queda el setup propuesto</p>
 
   <div class="callout ok">
@@ -405,7 +503,7 @@ footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-
 <hr class="hr">
 
 <section id="plan">
-  <h2 data-num="04">Plan de migración</h2>
+  <h2 data-num="05">Plan de migración</h2>
   <p class="section-sub">/ ~3-4 horas en 5 fases, idealmente en ventana de baja actividad</p>
 
   <div class="phase">
@@ -477,7 +575,7 @@ footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-
 <hr class="hr">
 
 <section id="mejoras">
-  <h2 data-num="05">Mejoras adicionales</h2>
+  <h2 data-num="06">Mejoras adicionales</h2>
   <p class="section-sub">/ independientes de la consolidación, pero recomendadas</p>
   <ol>
     <li><strong>Bajar <code>max messages</code> de 75 → 15</strong> — 75 es excesivo y puede generar spam si el bot entra en loop.</li>
@@ -494,7 +592,7 @@ footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-
 <hr class="hr">
 
 <section id="pasos">
-  <h2 data-num="06">Próximos pasos sugeridos</h2>
+  <h2 data-num="07">Próximos pasos sugeridos</h2>
   <p class="section-sub">/ qué hacer mañana</p>
   <ol>
     <li>Validar este análisis con el cliente — confirmar que la consolidación es el objetivo</li>
