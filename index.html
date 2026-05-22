@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Auditoría Conversation AI — Super Laptop RD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0a0a0b;
+  --bg-2: #111114;
+  --bg-3: #18181c;
+  --bg-4: #1f1f24;
+  --border: #2a2a31;
+  --border-2: #3a3a44;
+  --text: #ededee;
+  --text-2: #b4b4ba;
+  --text-3: #76767e;
+  --accent: #ff6b35;
+  --accent-2: #ffa066;
+  --green: #4ade80;
+  --red: #f87171;
+  --yellow: #fbbf24;
+  --blue: #60a5fa;
+  --purple: #c084fc;
+  --grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+  overflow-x: hidden;
+}
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: var(--grain);
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.6;
+}
+.layout { display: grid; grid-template-columns: 280px 1fr; gap: 0; max-width: 1400px; margin: 0 auto; position: relative; z-index: 1; }
+aside {
+  position: sticky; top: 0; height: 100vh; padding: 32px 24px; border-right: 1px solid var(--border);
+  overflow-y: auto; background: linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 100%);
+}
+aside h1 { font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 700; margin-bottom: 6px; letter-spacing: -0.02em; }
+aside .sub { font-size: 12px; color: var(--text-3); margin-bottom: 28px; }
+aside nav ol { list-style: none; counter-reset: section; }
+aside nav li { margin-bottom: 4px; counter-increment: section; }
+aside nav a {
+  display: block; padding: 8px 12px; color: var(--text-2); text-decoration: none;
+  font-size: 13px; border-radius: 6px; transition: all 0.15s ease; border-left: 2px solid transparent;
+}
+aside nav a::before { content: counter(section) ". "; color: var(--text-3); font-variant-numeric: tabular-nums; margin-right: 6px; }
+aside nav a:hover { background: var(--bg-3); color: var(--text); border-left-color: var(--accent); }
+main { padding: 64px 64px 120px; min-width: 0; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: 1fr; }
+  aside { position: relative; height: auto; border-right: 0; border-bottom: 1px solid var(--border); }
+  main { padding: 32px 24px 80px; }
+}
+.hero { margin-bottom: 64px; padding-bottom: 48px; border-bottom: 1px solid var(--border); }
+.eyebrow { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--accent); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 16px; padding: 4px 10px; background: rgba(255, 107, 53, 0.08); border-radius: 4px; border: 1px solid rgba(255, 107, 53, 0.2); }
+h1.title { font-family: 'Space Grotesk', sans-serif; font-size: 52px; font-weight: 700; line-height: 1.05; letter-spacing: -0.03em; margin-bottom: 16px; background: linear-gradient(135deg, var(--text) 0%, var(--accent-2) 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.lead { font-size: 18px; color: var(--text-2); max-width: 720px; line-height: 1.5; }
+.meta-row { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px; font-size: 13px; color: var(--text-3); font-family: 'JetBrains Mono', monospace; }
+.meta-row span strong { color: var(--text-2); margin-right: 4px; }
+section { margin-bottom: 80px; scroll-margin-top: 32px; }
+section > h2 { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 8px; line-height: 1.15; }
+section > h2::before { content: attr(data-num); display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 14px; font-weight: 500; color: var(--accent); margin-right: 16px; vertical-align: middle; }
+section .section-sub { color: var(--text-3); font-size: 14px; margin-bottom: 32px; font-family: 'JetBrains Mono', monospace; }
+h3 { font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600; margin: 32px 0 16px; letter-spacing: -0.01em; }
+h4 { font-size: 16px; font-weight: 600; margin: 24px 0 12px; color: var(--text); }
+p { margin-bottom: 14px; color: var(--text-2); }
+strong { color: var(--text); font-weight: 600; }
+em { color: var(--text-2); font-style: italic; }
+code { font-family: 'JetBrains Mono', monospace; font-size: 0.88em; background: var(--bg-3); padding: 2px 6px; border-radius: 4px; border: 1px solid var(--border); color: var(--accent-2); }
+ul, ol { margin: 12px 0 16px 24px; color: var(--text-2); }
+li { margin-bottom: 6px; }
+li::marker { color: var(--text-3); }
+
+.tldr {
+  background: linear-gradient(135deg, rgba(255, 107, 53, 0.08) 0%, rgba(255, 160, 102, 0.03) 100%);
+  border: 1px solid rgba(255, 107, 53, 0.25);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  padding: 28px 32px;
+  margin-bottom: 64px;
+  position: relative;
+}
+.tldr::before { content: 'TL;DR'; position: absolute; top: -10px; left: 24px; background: var(--bg); padding: 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 600; color: var(--accent); letter-spacing: 0.12em; }
+.tldr p { color: var(--text); font-size: 16px; margin-bottom: 12px; line-height: 1.6; }
+.tldr p:last-child { margin-bottom: 0; }
+
+.callout { padding: 16px 20px; border-radius: 8px; margin: 20px 0; border: 1px solid; display: flex; gap: 14px; align-items: flex-start; }
+.callout-icon { font-size: 18px; line-height: 1.3; flex-shrink: 0; }
+.callout-body { flex: 1; }
+.callout-body p:last-child { margin-bottom: 0; }
+.callout.warn { background: rgba(251, 191, 36, 0.06); border-color: rgba(251, 191, 36, 0.25); }
+.callout.warn .callout-icon { color: var(--yellow); }
+.callout.danger { background: rgba(248, 113, 113, 0.06); border-color: rgba(248, 113, 113, 0.25); }
+.callout.danger .callout-icon { color: var(--red); }
+.callout.ok { background: rgba(74, 222, 128, 0.06); border-color: rgba(74, 222, 128, 0.25); }
+.callout.ok .callout-icon { color: var(--green); }
+.callout.info { background: rgba(96, 165, 250, 0.06); border-color: rgba(96, 165, 250, 0.25); }
+.callout.info .callout-icon { color: var(--blue); }
+
+.kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin: 24px 0; }
+.kpi { background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 20px; }
+.kpi .label { font-size: 12px; color: var(--text-3); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 8px; font-family: 'JetBrains Mono', monospace; }
+.kpi .value { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: var(--text); line-height: 1; }
+.kpi .trend { font-size: 12px; margin-top: 6px; font-family: 'JetBrains Mono', monospace; }
+.kpi .trend.up { color: var(--green); }
+.kpi .trend.down { color: var(--red); }
+.kpi .trend.neutral { color: var(--text-3); }
+
+table { width: 100%; border-collapse: collapse; margin: 20px 0; background: var(--bg-2); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); font-size: 14px; }
+th { background: var(--bg-3); color: var(--text); font-weight: 600; text-align: left; padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+td { padding: 12px 16px; border-bottom: 1px solid var(--border); color: var(--text-2); }
+tr:last-child td { border-bottom: 0; }
+tr:hover td { background: var(--bg-3); }
+td.num { font-family: 'JetBrains Mono', monospace; text-align: right; font-variant-numeric: tabular-nums; }
+td.center { text-align: center; }
+.tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 11px; font-family: 'JetBrains Mono', monospace; font-weight: 500; letter-spacing: 0.02em; }
+.tag.red { background: rgba(248, 113, 113, 0.12); color: var(--red); border: 1px solid rgba(248, 113, 113, 0.25); }
+.tag.yellow { background: rgba(251, 191, 36, 0.12); color: var(--yellow); border: 1px solid rgba(251, 191, 36, 0.25); }
+.tag.green { background: rgba(74, 222, 128, 0.12); color: var(--green); border: 1px solid rgba(74, 222, 128, 0.25); }
+.tag.blue { background: rgba(96, 165, 250, 0.12); color: var(--blue); border: 1px solid rgba(96, 165, 250, 0.25); }
+
+.bot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 24px 0; }
+.bot-card { background: var(--bg-2); border: 1px solid var(--border); border-radius: 12px; padding: 22px; position: relative; }
+.bot-card .bot-name { font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 600; margin-bottom: 4px; }
+.bot-card .bot-channel { font-size: 12px; font-family: 'JetBrains Mono', monospace; color: var(--accent); margin-bottom: 16px; }
+.bot-card ul { list-style: none; margin: 0; font-size: 13px; }
+.bot-card ul li { padding: 4px 0; display: flex; justify-content: space-between; color: var(--text-2); border-bottom: 1px dashed var(--border); }
+.bot-card ul li:last-child { border-bottom: 0; }
+.bot-card ul li span:last-child { color: var(--text); font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+
+.diagram-box {
+  background: var(--bg-2); border: 1px solid var(--border); border-radius: 12px;
+  padding: 32px; margin: 24px 0; font-family: 'JetBrains Mono', monospace;
+  font-size: 12.5px; line-height: 1.5; white-space: pre; overflow-x: auto;
+  color: var(--text-2);
+}
+.diagram-box .label-arrow { color: var(--accent); }
+.diagram-box .label-bot { color: var(--accent-2); font-weight: 600; }
+.diagram-box .label-channel { color: var(--blue); }
+
+.phase { background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: 22px 24px; margin-bottom: 14px; }
+.phase-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 12px; }
+.phase-num { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--accent); }
+.phase-title { font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 600; }
+.phase-time { margin-left: auto; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--text-3); }
+.phase ul { margin: 0 0 0 20px; font-size: 14px; }
+
+footer { margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--border); color: var(--text-3); font-size: 13px; }
+footer .signature { font-family: 'Space Grotesk', sans-serif; color: var(--text-2); margin-top: 8px; }
+
+.hr { border: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--border), transparent); margin: 48px 0; }
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+  <h1>Auditoría<br>Conversation AI</h1>
+  <div class="sub">Super Laptop RD<br>22 May 2026</div>
+  <nav>
+    <ol>
+      <li><a href="#tldr">Resumen ejecutivo</a></li>
+      <li><a href="#hoy">Estado actual</a></li>
+      <li><a href="#analisis">Análisis</a></li>
+      <li><a href="#viabilidad">Viabilidad consolidación</a></li>
+      <li><a href="#plan">Plan de migración</a></li>
+      <li><a href="#mejoras">Mejoras adicionales</a></li>
+      <li><a href="#pasos">Próximos pasos</a></li>
+    </ol>
+  </nav>
+</aside>
+
+<main>
+<div class="hero">
+  <span class="eyebrow">Auditoría técnica · Conversation AI</span>
+  <h1 class="title">¿3 bots o 1?<br>Diagnóstico Carla</h1>
+  <p class="lead">Análisis completo de los 3 agentes de Conversation AI desplegados en la subcuenta de Super Laptop rd. Evaluación de redundancia, limitaciones de GHL y viabilidad de consolidación en un único bot multi-canal.</p>
+  <div class="meta-row">
+    <span><strong>Cliente:</strong> Super Laptop rd</span>
+    <span><strong>Location:</strong> WPLBaGUZclT3tVFTGJ6U</span>
+    <span><strong>Plataforma:</strong> app.signagerd.com</span>
+    <span><strong>Auditor:</strong> Andrés (AL Consulting)</span>
+  </div>
+</div>
+
+<div class="tldr" id="tldr">
+  <p><strong>Sí, es 100% viable consolidar los 3 bots Carla en uno solo.</strong> De hecho, ya casi son uno solo: la Personalidad y el Objetivo son <strong>palabra por palabra idénticos</strong> en los 3, y los escenarios también. La única diferencia real es el canal asignado (WhatsApp / WhatsApp / FB+IG) y la lista de productos — donde ya hay errores de desincronización propios de mantener 3 copias del mismo prompt.</p>
+  <p><strong>Tiempo estimado de migración:</strong> 3 a 4 horas. <strong>Beneficio:</strong> un único prompt para mantener, una sola lista de productos, menos errores, mejor reportería.</p>
+</div>
+
+<section id="hoy">
+  <h2 data-num="01">Estado actual</h2>
+  <p class="section-sub">/ inventario y configuración de los 3 bots</p>
+
+  <h3>Inventario de bots</h3>
+  <table>
+    <thead>
+      <tr><th>#</th><th>Bot</th><th>Estado</th><th>Canal</th><th>Última edición</th></tr>
+    </thead>
+    <tbody>
+      <tr><td class="num">1</td><td><strong>Carla Super Laptop</strong></td><td><span class="tag green">Piloto automático</span></td><td>WhatsApp</td><td>12 May 2026</td></tr>
+      <tr><td class="num">2</td><td><strong>Carla Super Laptop Empresas</strong></td><td><span class="tag green">Piloto automático</span></td><td>WhatsApp</td><td>26 Abr 2026</td></tr>
+      <tr><td class="num">3</td><td><strong>Carla Super Laptop Redes</strong></td><td><span class="tag green">Piloto automático</span></td><td>Facebook · Instagram</td><td>26 Abr 2026</td></tr>
+      <tr><td class="num">4</td><td>NO <em>(default GHL)</em></td><td><span class="tag red">Principal · Apagado</span></td><td>SMS · IG · +4</td><td>14 Feb 2026</td></tr>
+    </tbody>
+  </table>
+
+  <div class="callout warn">
+    <span class="callout-icon">⚠</span>
+    <div class="callout-body">
+      <p><strong>Nota crítica del setup actual:</strong> GHL indica que "únicamente el agente principal responderá a los mensajes entrantes". El bot principal <code>NO</code> está apagado y los 3 Carla no son principales, así que están disparándose <strong>vía Workflows con Bot Trigger Action</strong> (no como respuesta automática nativa). El routing real lo deciden los workflows <code>Leads Whatsapp</code>, <code>Leads de Facebook</code> y <code>Leads de instagram</code>.</p>
+    </div>
+  </div>
+
+  <h3>Métricas del último mes</h3>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="label">Contactos únicos</div><div class="value">686</div><div class="trend down">▼ 32.48% vs mes ant.</div></div>
+    <div class="kpi"><div class="label">Acciones activadas</div><div class="value">924</div><div class="trend up">▲ 3.24%</div></div>
+    <div class="kpi"><div class="label">Citas reservadas</div><div class="value">0</div><div class="trend neutral">acción sin uso</div></div>
+    <div class="kpi"><div class="label">Horas ahorradas</div><div class="value">11.19</div><div class="trend down">▼ 36.04%</div></div>
+    <div class="kpi"><div class="label">Conversaciones totales</div><div class="value">2,453</div><div class="trend neutral">histórico</div></div>
+  </div>
+
+  <h3>Configuración técnica (idéntica en los 3)</h3>
+  <table>
+    <thead><tr><th>Parámetro</th><th>Valor</th></tr></thead>
+    <tbody>
+      <tr><td>Modelo LLM</td><td><code>OpenAI GPT 4.1</code></td></tr>
+      <tr><td>Tiempo de espera antes de responder</td><td>12 segundos</td></tr>
+      <tr><td>Max mensajes que puede enviar el bot</td><td><span class="tag yellow">75</span> &nbsp; <em>(estándar = 5–15)</em></td></tr>
+      <tr><td>Modo</td><td>Piloto automático</td></tr>
+      <tr><td>Tokens estimados del prompt</td><td>~5,000–6,000</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Estructura del prompt — comparación</h3>
+  <div class="bot-grid">
+    <div class="bot-card">
+      <div class="bot-name">Carla Super Laptop</div>
+      <div class="bot-channel">WhatsApp</div>
+      <ul>
+        <li><span>Personalidad</span><span>2,628 ch</span></li>
+        <li><span>Objetivo</span><span>853 ch</span></li>
+        <li><span>Escenarios + productos</span><span>6,704 ch</span></li>
+        <li><span>Productos referenciados</span><span>~25</span></li>
+        <li><span>Add Contact Info</span><span>9</span></li>
+        <li><span>Activar workflow</span><span>4</span></li>
+        <li><span>Transferencia humano</span><span>1</span></li>
+        <li><span>Seguimiento automático</span><span>1</span></li>
+      </ul>
+    </div>
+    <div class="bot-card">
+      <div class="bot-name">Carla Super Laptop Empresas</div>
+      <div class="bot-channel">WhatsApp</div>
+      <ul>
+        <li><span>Personalidad</span><span>2,628 ch</span></li>
+        <li><span>Objetivo</span><span>853 ch</span></li>
+        <li><span>Escenarios + productos</span><span>6,197 ch</span></li>
+        <li><span>Productos referenciados</span><span>~20</span></li>
+        <li><span>Add Contact Info</span><span>9</span></li>
+        <li><span>Activar workflow</span><span style="color:var(--red)">0</span></li>
+        <li><span>Transferencia humano</span><span>1</span></li>
+        <li><span>Seguimiento automático</span><span>1</span></li>
+      </ul>
+    </div>
+    <div class="bot-card">
+      <div class="bot-name">Carla Super Laptop Redes</div>
+      <div class="bot-channel">Facebook + Instagram</div>
+      <ul>
+        <li><span>Personalidad</span><span>2,628 ch</span></li>
+        <li><span>Objetivo</span><span>853 ch</span></li>
+        <li><span>Escenarios + productos</span><span>6,900 ch</span></li>
+        <li><span>Productos referenciados</span><span>~27 ⚠</span></li>
+        <li><span>Add Contact Info</span><span>12</span></li>
+        <li><span>Activar workflow</span><span>4</span></li>
+        <li><span>Transferencia humano</span><span>1</span></li>
+        <li><span>Seguimiento automático</span><span>1</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="callout danger">
+    <span class="callout-icon">●</span>
+    <div class="callout-body">
+      <p><strong>Personalidad y Objetivo son palabra por palabra idénticos</strong> en los 3 bots. No es una similitud aproximada: son el mismo texto copiado tres veces. Los escenarios (Reparación / Compra promo / No sabe qué comprar), reglas, tono y saludo también son idénticos.</p>
+    </div>
+  </div>
+
+  <h3>Custom Fields que llena el bot</h3>
+  <p><strong>Carla SL y Empresas (9):</strong> Equipo a reparar · Equipo de la promoción · Factura · Marca y Modelo · Garantía · Presupuesto · Falla · Enciende · Servicio</p>
+  <p><strong>Carla Redes (12):</strong> los 9 anteriores + 3 campos extra. La diferencia sugiere campos adicionales relacionados al canal social que conviene revisar uno a uno antes de consolidar.</p>
+
+  <h3>Workflows del proyecto (33 totales)</h3>
+  <ul>
+    <li><strong>Proceso de reparación (12):</strong> <code>0- MUEVE DE FUNNEL A REPARACIONES</code> → <code>0.0- FORMULARIO REPARACIONES</code> → <code>1 INGRESO DEL EQUIPO</code> → <code>2 EN REVISIÓN TÉCNICA</code> → <code>3 DIAGNÓSTICO REALIZADO</code> → <code>4 ESPERANDO APROBACIÓN</code> → <code>5 APROBADO → EN REPARACIÓN</code> → <code>6 EN ESPERA</code> → <code>7 REPARACIÓN FINALIZADA</code> → <code>8 LISTO PARA RETIRO</code> → <code>9 ENTREGADO</code> → <code>10- ARCHIVADO</code></li>
+    <li><strong>Gestión del bot (3):</strong> <code>Activar IA</code>, <code>Desactivar IA</code>, <code>Sin IA por etapas</code></li>
+    <li><strong>Routing por canal (4):</strong> <code>Entrada de leads + API</code>, <code>Leads Whatsapp</code>, <code>Leads de Facebook</code>, <code>Leads de instagram</code> — disparan cada bot</li>
+    <li><strong>Pipeline / nurturing (14):</strong> <code>Precalificado</code>, <code>Calificados- Leads</code>, <code>Reparaacion - Leads</code>, <code>Reparación</code>, <code>Cierre - Ventas</code>, <code>Frío Abandonado</code>, <code>Lead Frío</code>, <code>Abandonado Frío Cliente</code>, <code>Intencion de compra</code>, <code>Respondió Seguimiento</code>, <code>Seguimiento Cotización Enviada</code>, <code>Etiquetado de Leads Meta Calificados</code> <em>(draft)</em>, <code>Form</code>, <code>Actualizar campos de oportunidad</code></li>
+  </ul>
+</section>
+
+<hr class="hr">
+
+<section id="analisis">
+  <h2 data-num="02">Análisis: ¿cuál es el problema?</h2>
+  <p class="section-sub">/ qué diferencia realmente los 3 bots y qué cuesta mantenerlos</p>
+
+  <h3>Comparación dimensión por dimensión</h3>
+  <table>
+    <thead><tr><th>Dimensión</th><th>¿Difiere entre bots?</th></tr></thead>
+    <tbody>
+      <tr><td>Modelo LLM (GPT 4.1)</td><td><span class="tag red">No</span> Idéntico</td></tr>
+      <tr><td>Personalidad (2,628 chars)</td><td><span class="tag red">No</span> Palabra por palabra igual</td></tr>
+      <tr><td>Objetivo (853 chars)</td><td><span class="tag red">No</span> Palabra por palabra igual</td></tr>
+      <tr><td>Escenarios (Reparación / Compra / No sabe)</td><td><span class="tag red">No</span> Idénticos</td></tr>
+      <tr><td>Reglas de disponibilidad / contexto / sucursales</td><td><span class="tag red">No</span> Idénticas</td></tr>
+      <tr><td>Tono y restricciones</td><td><span class="tag red">No</span> Idénticos</td></tr>
+      <tr><td>Saludo inicial</td><td><span class="tag red">No</span> Idéntico</td></tr>
+      <tr><td>Acciones de Detener / Transferencia / Seguimiento</td><td><span class="tag red">No</span> Idénticas (1 c/u)</td></tr>
+      <tr><td>Lista de productos</td><td><span class="tag yellow">Sí, por error</span> Difiere por desincronización de mantenimiento, no por diseño</td></tr>
+      <tr><td>Add Contact Info</td><td><span class="tag yellow">Sí, leve</span> 9 en SL/Empresas vs 12 en Redes</td></tr>
+      <tr><td>Activar workflows</td><td><span class="tag yellow">Sí</span> 4 en SL/Redes vs 0 en Empresas</td></tr>
+      <tr><td><strong>Canal asignado</strong></td><td><span class="tag green">Sí</span> ÚNICA diferencia real (WA / WA / FB+IG)</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Costos del setup actual</h3>
+  <ol>
+    <li><strong>Triple mantenimiento</strong> — cada cambio de prompt, cada producto nuevo, cada precio actualizado se replica 3 veces. Fuente garantizada de errores.</li>
+    <li><strong>Desincronización ya visible</strong> — Empresas tiene 5 productos menos que SL; Redes tiene productos duplicados con CVs distintos; falta de Custom Value en algunos productos.</li>
+    <li><strong>Empresas no activa workflows</strong> (0 vs 4 en los otros dos). Si en SL un cliente que pide compra dispara <code>Calificados- Leads</code>, en Empresas no lo hace. <strong>Comportamiento inconsistente entre canales.</strong></li>
+    <li><strong>Reportería fragmentada</strong> — para analizar performance por canal (WhatsApp vs IG vs FB) hay que mirar bot por bot.</li>
+    <li><strong>0 citas reservadas</strong> — la acción existe pero no se activa porque el prompt no la menciona ni la pide. Indica acciones configuradas pero nunca conectadas en el prompt.</li>
+    <li><strong>75 mensajes/conversación</strong> — límite altísimo. Si el bot entra en loop con un lead puede generar 75 mensajes y verse como spam.</li>
+  </ol>
+</section>
+
+<hr class="hr">
+
+<section id="viabilidad">
+  <h2 data-num="03">Viabilidad de consolidación: 3 → 1</h2>
+  <p class="section-sub">/ qué permite GHL y cómo queda el setup propuesto</p>
+
+  <div class="callout ok">
+    <span class="callout-icon">✓</span>
+    <div class="callout-body">
+      <p><strong>GHL Conversation AI V2 permite todo lo necesario:</strong> múltiples canales por bot (WhatsApp + FB + IG + SMS + Webchat + Email + GMB en simultáneo), hasta 7 Knowledge Bases asignadas al mismo bot, y bot único marcado como Principal que recibe automáticamente todos los inbounds sin necesidad de workflows extra.</p>
+    </div>
+  </div>
+
+  <h3>Limitaciones de GHL a considerar</h3>
+  <table>
+    <thead><tr><th>Limitación</th><th>Impacto en Super Laptop</th></tr></thead>
+    <tbody>
+      <tr><td>Solo el bot principal responde a inbounds automáticamente</td><td><span class="tag green">OK</span> Es exactamente lo que queremos: 1 bot principal con los 3 canales</td></tr>
+      <tr><td>Bots no-principales solo se disparan con workflow Bot Trigger Action</td><td><span class="tag yellow">Migrar</span> Hay que migrar 4 workflows que apuntan a Carla SL/Redes, o borrar la acción si el bot ya es principal</td></tr>
+      <tr><td>Custom Values por subaccount</td><td><span class="tag green">OK</span> Ya son únicos en la subcuenta; sin problema</td></tr>
+      <tr><td>Custom Fields por subaccount</td><td><span class="tag green">OK</span> Los 9 CFs (Equipo, Falla, etc.) ya existen una sola vez</td></tr>
+      <tr><td>Knowledge Base: max 15 por location, 7 asignables por bot</td><td><span class="tag green">OK</span> Sobra holgura</td></tr>
+      <tr><td>Sin API CRUD para bots — todo cambio se hace en UI</td><td><span class="tag yellow">Manual</span> Migración paso a paso ~3-4 hs</td></tr>
+    </tbody>
+  </table>
+
+  <h3>Diseño propuesto: 1 bot multi-canal</h3>
+  <div class="diagram-box">┌─────────────────────────────────────────────────────────────────┐
+│  <span class="label-bot">BOT ÚNICO: CARLA</span> <span style="color:var(--text-3)">(principal)</span>                              │
+│                                                                 │
+│  • Canales: WhatsApp + Facebook + Instagram                     │
+│  • Modelo: GPT 4.1                                              │
+│  • Max msgs: 15  <span style="color:var(--text-3)">(no 75)</span>                                         │
+│  • Prompt: idéntico al actual + lista de productos UNIFICADA    │
+│                                                                 │
+│  Bot Actions:                                                   │
+│    ├ Información de contacto: 12 CFs (incluye los 3 extra)      │
+│    ├ Activar workflow: 4                                        │
+│    ├ Transferencia a humano: 1                                  │
+│    ├ Seguimiento automático: 1                                  │
+│    ├ Detener bot: 1                                             │
+│    └ Reserva de citas: 1  <span style="color:var(--green)">(NUEVO — hoy en 0)</span>                     │
+└─────────────────────────────────────────────────────────────────┘
+                              │
+          <span class="label-arrow">┌───────────────┼───────────────┐</span>
+          <span class="label-arrow">▼               ▼               ▼</span>
+   <span class="label-channel">📱 WhatsApp     📘 Facebook    📷 Instagram</span></div>
+</section>
+
+<hr class="hr">
+
+<section id="plan">
+  <h2 data-num="04">Plan de migración</h2>
+  <p class="section-sub">/ ~3-4 horas en 5 fases, idealmente en ventana de baja actividad</p>
+
+  <div class="phase">
+    <div class="phase-header"><span class="phase-num">FASE 1</span><span class="phase-title">Preparación</span><span class="phase-time">~1h</span></div>
+    <ul>
+      <li>Unificar las 3 listas de productos en una sola limpia (~30 productos únicos, sin duplicados, todos con su Custom Value mapeado)</li>
+      <li>Identificar los 3 Custom Fields extra que tiene Carla Redes y decidir si se mantienen o se descartan</li>
+      <li>Backup: exportar los 3 prompts actuales a archivos versionados</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header"><span class="phase-num">FASE 2</span><span class="phase-title">Crear bot consolidado</span><span class="phase-time">~1h</span></div>
+    <ul>
+      <li>Renombrar <code>Carla Super Laptop</code> → <code>Carla</code> (o crear uno nuevo)</li>
+      <li>Pegar el prompt unificado (Personalidad + Objetivo + Escenarios con lista limpia)</li>
+      <li>Asignar 3 canales: WhatsApp + Facebook + Instagram</li>
+      <li>Configurar 12 Add Contact Info actions (los 9 + los 3 extra de Redes)</li>
+      <li>Configurar 4 Activar Workflow (los mismos que tiene SL/Redes)</li>
+      <li>Configurar Detener bot, Transferencia, Seguimiento (1 c/u)</li>
+      <li>Bajar <code>max messages</code> de 75 → 15</li>
+      <li>Marcar como Bot Principal</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header"><span class="phase-num">FASE 3</span><span class="phase-title">Migrar workflows</span><span class="phase-time">~45 min</span></div>
+    <ul>
+      <li>Editar <code>Leads Whatsapp</code>, <code>Leads de Facebook</code>, <code>Leads de instagram</code>: si tienen Bot Trigger Action apuntando a Carla SL/Empresas/Redes, redirigir al bot único — o borrar esa acción si el bot ya es principal (responde automáticamente)</li>
+      <li>Revisar <code>Activar IA</code>, <code>Desactivar IA</code>, <code>Sin IA por etapas</code> por si referencian un bot ID específico</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header"><span class="phase-num">FASE 4</span><span class="phase-title">Pruebas</span><span class="phase-time">~30 min</span></div>
+    <ul>
+      <li>Conversación de prueba en WhatsApp → verificar respuesta</li>
+      <li>Conversación en Instagram DM → verificar respuesta</li>
+      <li>Conversación en Facebook Messenger → verificar respuesta</li>
+      <li>Probar los 3 escenarios + Financiamiento + Sucursal</li>
+      <li>Verificar que los 12 CFs se llenan correctamente</li>
+      <li>Verificar que los workflows se disparan desde el bot</li>
+    </ul>
+  </div>
+
+  <div class="phase">
+    <div class="phase-header"><span class="phase-num">FASE 5</span><span class="phase-title">Apagar / archivar</span><span class="phase-time">~15 min</span></div>
+    <ul>
+      <li>Carla Super Laptop Empresas → Deshabilitar</li>
+      <li>Carla Super Laptop Redes → Deshabilitar</li>
+      <li>Quedar con 1 bot activo + el bot "NO" (default) apagado</li>
+      <li>Renombrar "NO" como archivado (no se puede borrar el default)</li>
+    </ul>
+  </div>
+
+  <h3>Riesgos y mitigaciones</h3>
+  <table>
+    <thead><tr><th>Riesgo</th><th>Mitigación</th></tr></thead>
+    <tbody>
+      <tr><td>Pérdida de personalización por canal (ej: tono más informal en IG)</td><td>No aplica: hoy el prompt es idéntico, no hay diferenciación intencional</td></tr>
+      <tr><td>Migración rompe conversaciones en curso</td><td>Ejecutar en horario de baja actividad (madrugada)</td></tr>
+      <tr><td>Workflow no encuentra el bot al disparar</td><td>Revisar uno por uno los workflows después de la migración</td></tr>
+      <tr><td>Cliente reporta que "ya no responde por X canal"</td><td>Pruebas exhaustivas de los 3 canales antes de apagar los bots viejos</td></tr>
+      <tr><td>Rate-limits con muchos canales en un bot</td><td>No documentado como problema; bots multi-canal son el patrón estándar</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<hr class="hr">
+
+<section id="mejoras">
+  <h2 data-num="05">Mejoras adicionales</h2>
+  <p class="section-sub">/ independientes de la consolidación, pero recomendadas</p>
+  <ol>
+    <li><strong>Bajar <code>max messages</code> de 75 → 15</strong> — 75 es excesivo y puede generar spam si el bot entra en loop.</li>
+    <li><strong>Activar la acción de Reserva de citas</strong> — hoy 0 citas reservadas pese a estar la acción configurada. Agregar al prompt: "Si el cliente confirma intención de visita a sucursal, ofrecer agendar cita".</li>
+    <li><strong>Limpiar productos duplicados</strong> — "Laptop Oficina Dell 5420 i5 10Gen" aparece 2 veces; varios "Laptop económica →" sin Custom Value asignado.</li>
+    <li><strong>Agregar Custom Value <code>correo_de_salida</code></strong> (patrón AL Consulting) si los workflows envían emails — evita hardcodear emails en las acciones.</li>
+    <li><strong>Versionar el prompt</strong> — guardar <code>carla-v1.md</code>, <code>carla-v2.md</code>... cada vez que se modifique, archivando los previos. Hoy se está editando en vivo sin historial.</li>
+    <li><strong>Knowledge Base estructurada</strong> — si Super Laptop tiene FAQs, catálogo PDF, políticas de garantía, etc., conviene cargarlos como KB en lugar de tener todo en el prompt. Permite al bot responder con citas y limpia el prompt.</li>
+    <li><strong>Revisar las 9 (o 12) Add Contact Info</strong> — asegurar que cada una se referencia en el prompt con una pregunta clara que el bot debe hacer para extraer el dato.</li>
+    <li><strong>Habilitar <code>botServiceEnabled</code></strong> en la subcuenta si no lo está (la API reportó <code>false</code> en el header del location).</li>
+  </ol>
+</section>
+
+<hr class="hr">
+
+<section id="pasos">
+  <h2 data-num="06">Próximos pasos sugeridos</h2>
+  <p class="section-sub">/ qué hacer mañana</p>
+  <ol>
+    <li>Validar este análisis con el cliente — confirmar que la consolidación es el objetivo</li>
+    <li>Decidir si hay alguna diferencia por canal que quiera mantenerse (ej: en IG ser más informal). Hoy NO hay esa diferencia en el prompt, pero conviene preguntar antes de unificar.</li>
+    <li>Programar ventana de migración (idealmente fuera de horario comercial)</li>
+    <li>Ejecutar plan de migración Fase 1 → Fase 5</li>
+    <li>Monitorear primeras 48 horas post-migración</li>
+  </ol>
+</section>
+
+<footer>
+  <div>Auditoría preparada para <strong>Gregorio · Super Laptop RD</strong></div>
+  <div class="signature">Andrés Linares — AL Consulting</div>
+  <div style="margin-top:8px; font-family: 'JetBrains Mono', monospace; font-size: 11px;">2026-05-22</div>
+</footer>
+</main>
+</div>
+</body>
+</html>
